@@ -28,7 +28,9 @@ Please note all attributes are located under the ModMetaData heading. It may be 
 |loadBefore|mod name that this mod must be loaded before|If this mod needs to be loaded before another mod, you would put that mod name here|X|
 |loadAfter|mod name that this mod must be loaded after|If this mod needs to be loaded after another mod, you would put that mod name here|X|
 |recommendedMod|mod name that is recommended to be loaded with this mod|An additional mod that is recommended to be used with this mod|X|
-
+|images|mod images|||
+|images/logo|mod logo|||
+|images/screenshot|mod screenshots||X|
 
 **Example About.xml**
 ```XML
