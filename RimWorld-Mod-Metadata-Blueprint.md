@@ -9,6 +9,7 @@
 Please note all attributes are located under the ModMetaData heading. It may be clearer by looking at the example syntax below
 
 **Current attributes included in RimWorld release (A9 as of writing)**
+
 |Attribute|Explanation|
 |---------|-----------|
 |name     |Mod Name   |
